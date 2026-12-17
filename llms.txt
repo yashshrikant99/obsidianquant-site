@@ -1,6 +1,6 @@
 # ObsidianQuant Systems
 
-> Quant research and trading tools for Indian markets (NSE, F&O, MCX), plus free calculators and articles on generating income from markets.
+> Articles and free calculators on making an income from the markets in India: govt bonds, REITs, InvITs, SWP, tax, pledging and trading. Every number is sourced. Research and education only, not advice.
 
 ## Tools
 
@@ -9,8 +9,9 @@
 
 ## Articles
 
-- Coming soon at https://obsidianquantsystems.com/blog/
+- [Blog index](https://obsidianquantsystems.com/blog/): all posts. RSS: https://obsidianquantsystems.com/blog/index.xml
+- [How to generate income from financial markets](https://obsidianquantsystems.com/blog/how-to-generate-income-from-financial-markets): govt bond ladders, REIT and InvIT payouts (interest, dividend, repayment), SWP, new-regime tax, compared at ₹10L to ₹1 Cr; a backtest from Dec 2021 to Sep 2026; pledging haircuts and the 50% cash rule; the monthly return trading needs for ₹50,000 a month, pledged vs all cash.
 
 ## About
 
-- [Home](https://obsidianquantsystems.com/): what ObsidianQuant Systems builds.
+- [Home](https://obsidianquantsystems.com/): latest writing and calculators.

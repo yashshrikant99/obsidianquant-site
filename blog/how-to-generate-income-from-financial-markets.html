@@ -1,0 +1,1042 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><title>How to generate income from financial markets</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:wght@400;700&amp;family=Literata:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="ObsidianQuant Systems"/><meta property="og:title" content="How to generate income from financial markets"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="How to generate income from financial markets"/><meta name="twitter:description" content="How to get a monthly income from the markets in India: govt bonds, REITs, InvITs and SWP compared at ₹10L to ₹1 Cr, a real backtest from Dec 2021, tax, pledging for margin, and the return your trading needs to break even."/><meta property="og:description" content="How to get a monthly income from the markets in India: govt bonds, REITs, InvITs and SWP compared at ₹10L to ₹1 Cr, a real backtest from Dec 2021, tax, pledging for margin, and the return your trading needs to break even."/><meta property="og:image:alt" content="How to get a monthly income from the markets in India: govt bonds, REITs, InvITs and SWP compared at ₹10L to ₹1 Cr, a real backtest from Dec 2021, tax, pledging for margin, and the return your trading needs to break even."/><meta property="og:image" content="https://obsidianquantsystems.com/blog/static/og-image.png"/><meta property="og:image:url" content="https://obsidianquantsystems.com/blog/static/og-image.png"/><meta name="twitter:image" content="https://obsidianquantsystems.com/blog/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="obsidianquantsystems.com/blog"/><meta property="og:url" content="https://obsidianquantsystems.com/blog/how-to-generate-income-from-financial-markets"/><meta property="twitter:url" content="https://obsidianquantsystems.com/blog/how-to-generate-income-from-financial-markets"/><link rel="icon" href="./static/icon.png"/><meta name="description" content="How to get a monthly income from the markets in India: govt bonds, REITs, InvITs and SWP compared at ₹10L to ₹1 Cr, a real backtest from Dec 2021, tax, pledging for margin, and the return your trading needs to break even."/><meta name="generator" content="Quartz"/><link href="./index.css" rel="stylesheet" type="text/css" data-persist="true"/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiL1VzZXJzL3lhc2hzaHJpa2FudC9Eb2N1bWVudHMvQ29kaW5nL1N0b2NrIE1hcmtldC9vYnNpZGlhbnF1YW50LWJsb2cvcXVhcnR6L2NvbXBvbmVudHMvc3R5bGVzIiwic291cmNlcyI6WyJtZXJtYWlkLmlubGluZS5zY3NzIl0sIm5hbWVzIjpbXSwibWFwcGluZ3MiOiJBQUFBO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTtFQUNBOztBQUdGO0VBQ0U7RUFDQTs7QUFHRjtFQUNFOzs7QUFLRjtFQUNFO0VBQ0E7OztBQUlKO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFOztBQUdGO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTtFQUNBOztBQUdGO0VBQ0U7RUFDQTs7QUFJSjtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7O0FBR0Y7RUFDRTs7QUFJRjtFQUNFO0VBQ0E7RUFDQSIsInNvdXJjZXNDb250ZW50IjpbIi5leHBhbmQtYnV0dG9uIHtcbiAgcG9zaXRpb246IGFic29sdXRlO1xuICBkaXNwbGF5OiBmbGV4O1xuICBmbG9hdDogcmlnaHQ7XG4gIHBhZGRpbmc6IDAuNHJlbTtcbiAgbWFyZ2luOiAwLjNyZW07XG4gIHJpZ2h0OiAwOyAvLyBOT1RFOiByaWdodCB3aWxsIGJlIHNldCBpbiBtZXJtYWlkLmlubGluZS50c1xuICBjb2xvcjogdmFyKC0tZ3JheSk7XG4gIGJvcmRlci1jb2xvcjogdmFyKC0tZGFyayk7XG4gIGJhY2tncm91bmQtY29sb3I6IHZhcigtLWxpZ2h0KTtcbiAgYm9yZGVyOiAxcHggc29saWQ7XG4gIGJvcmRlci1yYWRpdXM6IDVweDtcbiAgb3BhY2l0eTogMDtcbiAgdHJhbnNpdGlvbjogMC4ycztcblxuICAmID4gc3ZnIHtcbiAgICBmaWxsOiB2YXIoLS1saWdodCk7XG4gICAgZmlsdGVyOiBjb250cmFzdCgwLjMpO1xuICB9XG5cbiAgJjpob3ZlciB7XG4gICAgY3Vyc29yOiBwb2ludGVyO1xuICAgIGJvcmRlci1jb2xvcjogdmFyKC0tc2Vjb25kYXJ5KTtcbiAgfVxuXG4gICY6Zm9jdXMge1xuICAgIG91dGxpbmU6IDA7XG4gIH1cbn1cblxucHJlIHtcbiAgJjpob3ZlciA+IC5leHBhbmQtYnV0dG9uIHtcbiAgICBvcGFjaXR5OiAxO1xuICAgIHRyYW5zaXRpb246IDAuMnM7XG4gIH1cbn1cblxuI21lcm1haWQtY29udGFpbmVyIHtcbiAgcG9zaXRpb246IGZpeGVkO1xuICBjb250YWluOiBsYXlvdXQ7XG4gIHotaW5kZXg6IDk5OTtcbiAgbGVmdDogMDtcbiAgdG9wOiAwO1xuICB3aWR0aDogMTAwdnc7XG4gIGhlaWdodDogMTAwdmg7XG4gIG92ZXJmbG93OiBoaWRkZW47XG4gIGRpc3BsYXk6IG5vbmU7XG4gIGJhY2tkcm9wLWZpbHRlcjogYmx1cig0cHgpO1xuICBiYWNrZ3JvdW5kOiByZ2JhKDAsIDAsIDAsIDAuNSk7XG5cbiAgJi5hY3RpdmUge1xuICAgIGRpc3BsYXk6IGlubGluZS1ibG9jaztcbiAgfVxuXG4gICYgPiAjbWVybWFpZC1zcGFjZSB7XG4gICAgYm9yZGVyOiAxcHggc29saWQgdmFyKC0tbGlnaHRncmF5KTtcbiAgICBiYWNrZ3JvdW5kLWNvbG9yOiB2YXIoLS1saWdodCk7XG4gICAgYm9yZGVyLXJhZGl1czogNXB4O1xuICAgIHBvc2l0aW9uOiBmaXhlZDtcbiAgICB0b3A6IDUwJTtcbiAgICBsZWZ0OiA1MCU7XG4gICAgdHJhbnNmb3JtOiB0cmFuc2xhdGUoLTUwJSwgLTUwJSk7XG4gICAgaGVpZ2h0OiA4MHZoO1xuICAgIHdpZHRoOiA4MHZ3O1xuICAgIG92ZXJmbG93OiBoaWRkZW47XG5cbiAgICAmID4gLm1lcm1haWQtY29udGVudCB7XG4gICAgICBwb3NpdGlvbjogcmVsYXRpdmU7XG4gICAgICB0cmFuc2Zvcm0tb3JpZ2luOiAwIDA7XG4gICAgICB0cmFuc2l0aW9uOiB0cmFuc2Zvcm0gMC4xcyBlYXNlO1xuICAgICAgb3ZlcmZsb3c6IHZpc2libGU7XG4gICAgICBtaW4taGVpZ2h0OiAyMDBweDtcbiAgICAgIG1pbi13aWR0aDogMjAwcHg7XG5cbiAgICAgIHByZSB7XG4gICAgICAgIG1hcmdpbjogMDtcbiAgICAgICAgYm9yZGVyOiBub25lO1xuICAgICAgfVxuXG4gICAgICBzdmcge1xuICAgICAgICBtYXgtd2lkdGg6IG5vbmU7XG4gICAgICAgIGhlaWdodDogYXV0bztcbiAgICAgIH1cbiAgICB9XG5cbiAgICAmID4gLm1lcm1haWQtY29udHJvbHMge1xuICAgICAgcG9zaXRpb246IGFic29sdXRlO1xuICAgICAgYm90dG9tOiAyMHB4O1xuICAgICAgcmlnaHQ6IDIwcHg7XG4gICAgICBkaXNwbGF5OiBmbGV4O1xuICAgICAgZ2FwOiA4cHg7XG4gICAgICBwYWRkaW5nOiA4cHg7XG4gICAgICBiYWNrZ3JvdW5kOiB2YXIoLS1saWdodCk7XG4gICAgICBib3JkZXI6IDFweCBzb2xpZCB2YXIoLS1saWdodGdyYXkpO1xuICAgICAgYm9yZGVyLXJhZGl1czogNnB4O1xuICAgICAgYm94LXNoYWRvdzogMCAycHggNHB4IHJnYmEoMCwgMCwgMCwgMC4xKTtcbiAgICAgIHotaW5kZXg6IDI7XG5cbiAgICAgIC5tZXJtYWlkLWNvbnRyb2wtYnV0dG9uIHtcbiAgICAgICAgZGlzcGxheTogZmxleDtcbiAgICAgICAgYWxpZ24taXRlbXM6IGNlbnRlcjtcbiAgICAgICAganVzdGlmeS1jb250ZW50OiBjZW50ZXI7XG4gICAgICAgIHdpZHRoOiAzMnB4O1xuICAgICAgICBoZWlnaHQ6IDMycHg7XG4gICAgICAgIHBhZGRpbmc6IDA7XG4gICAgICAgIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgICAgIGJhY2tncm91bmQ6IHZhcigtLWxpZ2h0KTtcbiAgICAgICAgY29sb3I6IHZhcigtLWRhcmspO1xuICAgICAgICBib3JkZXItcmFkaXVzOiA0cHg7XG4gICAgICAgIGN1cnNvcjogcG9pbnRlcjtcbiAgICAgICAgZm9udC1zaXplOiAxNnB4O1xuICAgICAgICBmb250LWZhbWlseTogdmFyKC0tYm9keUZvbnQpO1xuICAgICAgICB0cmFuc2l0aW9uOiBhbGwgMC4ycyBlYXNlO1xuXG4gICAgICAgICY6aG92ZXIge1xuICAgICAgICAgIGJhY2tncm91bmQ6IHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgICAgIH1cblxuICAgICAgICAmOmFjdGl2ZSB7XG4gICAgICAgICAgdHJhbnNmb3JtOiB0cmFuc2xhdGVZKDFweCk7XG4gICAgICAgIH1cblxuICAgICAgICAvLyBTdHlsZSB0aGUgcmVzZXQgYnV0dG9uIGRpZmZlcmVudGx5XG4gICAgICAgICY6bnRoLWNoaWxkKDIpIHtcbiAgICAgICAgICB3aWR0aDogYXV0bztcbiAgICAgICAgICBwYWRkaW5nOiAwIDEycHg7XG4gICAgICAgICAgZm9udC1zaXplOiAxNHB4O1xuICAgICAgICB9XG4gICAgICB9XG4gICAgfVxuICB9XG59XG4iXX0= */</style><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" data-persist="true"/><script src="./prescript.js" type="application/javascript" data-persist="true"></script><script type="application/javascript" data-persist="true">const fetchData = fetch("./static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://obsidianquantsystems.com/blog/index.xml"/></head><body data-slug="how-to-generate-income-from-financial-markets"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href=".">ObsidianQuant Systems</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="Reader mode"><title>Reader mode</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-0" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="./">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>How to generate income from financial markets</a></div></nav><h1 class="article-title">How to generate income from financial markets</h1><p show-comma="true" class="content-meta"><time datetime="2026-12-16T18:30:00.000Z">Dec 17, 2026</time><span>18 min read</span></p><ul class="tags"><li><a href="./tags/income" class="internal tag-link">income</a></li><li><a href="./tags/bonds" class="internal tag-link">bonds</a></li><li><a href="./tags/reits" class="internal tag-link">reits</a></li><li><a href="./tags/swp" class="internal tag-link">swp</a></li></ul></div></div><article class="popover-hint"><h1 id="how-to-generate-income-from-financial-markets">How to generate income from financial markets<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#how-to-generate-income-from-financial-markets" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<p>The question I keep coming back to is how do you get a fixed income out of the markets. Not one big win. Money that shows up every month whether the market moves or not.</p>
+<h2 id="why-im-even-looking-at-this">Why I’m even looking at this<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#why-im-even-looking-at-this" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>If you trade, withdrawing from your trading profits every month is not the way to go. Every rupee you take out stops compounding. Let the trading capital compound.</p>
+<p>So the income has to come from somewhere else. That’s where income assets come in. You invest in them, they pay you, and some of them can be pledged, so the same money still works as margin for your trading.</p>
+<p>One catch: ideally they shouldn’t be linked to the markets you’re trading. Say you pledge stocks and trade Nifty options. Right when you’re in a drawdown, the market falls, your stocks fall with it, the margin they give you shrinks and your capital size drops exactly when you can least afford it. Govt bonds don’t move with Nifty. That’s a big part of why they’re interesting here.</p>
+<p>The point of this whole post: a rough estimate of how much you’d need to get a consistent income from the markets, and what that leaves your trading to do if you trade full time.</p>
+<p>Every number is shown at 5 sizes: ₹10L, ₹25L, ₹50L, ₹75L and ₹1 Cr. Find your row.</p>
+<h2 id="what-each-asset-is-for">What each asset is for<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#what-each-asset-is-for" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th></th><th>What it does for you</th><th>Common examples</th></tr></thead><tbody><tr><td><strong>Growth</strong></td><td>compounds your money, may or may not pay you while you hold it</td><td>stocks, with or without dividends</td></tr><tr><td><strong>Protection</strong></td><td>insurance for your portfolio</td><td>option buying (puts)</td></tr><tr><td><strong>Income</strong></td><td>pays you for holding it</td><td>option selling, govt bonds, corporate bonds and debentures, REITs and InvITs</td></tr></tbody></table></div>
+<p>Think of it like a home:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Home</th><th>Markets</th></tr></thead><tbody><tr><td>the house goes up in value over time</td><td>growth: stocks</td></tr><tr><td>you rent it out</td><td>income: coupons, distributions, option premium</td></tr><tr><td>home insurance for the bad year</td><td>protection: puts</td></tr><tr><td>the rent pays for the insurance</td><td>the premium you collect pays for the puts</td></tr></tbody></table></div>
+<p>Option selling is very similar to running an insurance business. You collect premium every month and pay out when something goes wrong. Govt bonds give fixed income but no growth. Corporate bonds pay a better coupon, but now you’re also taking the company’s risk.</p>
+<p>Ideally every investor wants all 3 on the same money. Most portfolios only get 2. Growth + protection is easy. Income + safety is easy. All 3 on the same rupee takes work.</p>
+<p>This one is about the income part.</p>
+<h2 id="where-the-income-can-come-from">Where the income can come from<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#where-the-income-can-come-from" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th></th><th>Pays</th><th>A month per ₹10L (roughly)</th><th>Fixed?</th><th>Grows?</th><th>Easy to sell?</th><th>Main risk</th></tr></thead><tbody><tr><td>Govt bonds</td><td>every 6 months</td><td>₹5,250</td><td>yes</td><td>no</td><td>not really (see below)</td><td>rates move, inflation</td></tr><tr><td>Corporate bonds</td><td>monthly to yearly</td><td>depends on the company</td><td>yes</td><td>no</td><td>worse than govt</td><td>the company defaults</td></tr><tr><td>REITs</td><td>mostly every quarter</td><td>₹5,000</td><td>no</td><td>yes</td><td>yes, on the exchange</td><td>rents and occupancy</td></tr><tr><td>InvITs</td><td>mostly every quarter</td><td>₹9,000 (part is your own money back)</td><td>no</td><td>barely</td><td>yes, on the exchange</td><td>traffic, tariffs, debt</td></tr><tr><td>Dividend stocks</td><td>1 to 4 times a year</td><td>depends</td><td>no</td><td>yes</td><td>yes</td><td>the company cuts it</td></tr><tr><td>Option selling</td><td>every expiry</td><td>depends</td><td>no</td><td>no</td><td>yes</td><td>the one bad month</td></tr><tr><td>SWP from a fund</td><td>whenever you set it</td><td>₹3,333 at 4% a year</td><td>you pick the amount</td><td>yes, if you withdraw less than it makes</td><td>yes</td><td>a bad first few years</td></tr></tbody></table></div>
+<p>The rest of this post goes through govt bonds, REITs and InvITs, and SWP one by one, then puts them side by side.</p>
+<h2 id="govt-bonds">Govt bonds<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#govt-bonds" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Issued by the Government of India. As safe as it gets in rupees. You get a fixed coupon twice a year, every 6 months, and your principal back at maturity (<a href="https://www.rbi.org.in/commonperson/english/scripts/FAQs.aspx?Id=711" class="external">RBI<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>).</p>
+<h3 id="turning-2-payouts-a-year-into-12">Turning 2 payouts a year into 12<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#turning-2-payouts-a-year-into-12" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>One bond pays you twice a year. Six bonds with different coupon months pay you every month. That’s a ladder:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Bond</th><th>Pays in</th></tr></thead><tbody><tr><td>1</td><td>Jan, Jul</td></tr><tr><td>2</td><td>Feb, Aug</td></tr><tr><td>3</td><td>Mar, Sep</td></tr><tr><td>4</td><td>Apr, Oct</td></tr><tr><td>5</td><td>May, Nov</td></tr><tr><td>6</td><td>Jun, Dec</td></tr></tbody></table></div>
+<p><img src="./assets/income/ladder.png" alt="Same ₹10L, same 6.3% a year. The ladder pays every month."/></p>
+<p>Same ₹10L either way. One bond pays ₹31,500 twice a year. Six bonds pay ₹5,250 every month.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>You put in</th><th>One bond: twice a year</th><th>Ladder of six: every month</th></tr></thead><tbody><tr><td>₹10L</td><td>₹31,500</td><td>₹5,250</td></tr><tr><td>₹25L</td><td>₹78,750</td><td>₹13,125</td></tr><tr><td>₹50L</td><td>₹1.57L</td><td>₹26,250</td></tr><tr><td>₹75L</td><td>₹2.36L</td><td>₹39,375</td></tr><tr><td>₹1 Cr</td><td>₹3.15L</td><td>₹52,500</td></tr></tbody></table></div>
+<p>6.3% a year, before tax. That’s roughly where 10-year govt bonds traded in Sep 2026 (6.0 to 6.5% on the exchange).</p>
+<p>Mind you, each bond has its own coupon dates, fixed from when it was first issued. So the payout day inside each month won’t be the same. Fine for income, just don’t plan your rent around the 1st.</p>
+<p>One thing I got wrong at first: this works with bonds, not T-bills. T-bills don’t pay a coupon. You buy them at a discount and get the full value at maturity (<a href="https://www.rbi.org.in/commonperson/english/scripts/FAQs.aspx?Id=711" class="external">RBI<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>). Ladder them and you get lumps, not a monthly income.</p>
+<h3 id="the-main-main-main-issue-liquidity">The main main main issue: liquidity<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#the-main-main-main-issue-liquidity" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>What stops me from going all in on govt bonds isn’t safety. It’s liquidity.</p>
+<p>Open the market depth for any govt bond on Zerodha during market hours. It barely even exists.</p>
+<p>And it’s not just one bond. Here’s every govt bond listed on NSE next to the REITs, InvITs and a Nifty 50 ETF, by how much trades on a typical day:</p>
+<p><img src="./assets/income/liquidity.png" alt="How much trades on a typical day, every listed instrument"/></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th></th><th>Listed</th><th>Typical one: traded a day</th><th>Busiest one</th><th>Typical one: days it traded at all</th></tr></thead><tbody><tr><td>Govt bonds</td><td>132</td><td><strong>₹0</strong></td><td>₹4.92 Cr</td><td><strong>26%</strong></td></tr><tr><td>REITs</td><td>5</td><td>₹8.40 Cr</td><td>₹24.8 Cr</td><td>100%</td></tr><tr><td>InvITs</td><td>14</td><td>₹1.03 Cr</td><td>₹13.7 Cr</td><td>76%</td></tr><tr><td>Nifty 50 ETF</td><td>1</td><td>₹196 Cr</td><td>₹196 Cr</td><td>100%</td></tr></tbody></table></div>
+<p>(Dec 2025 to Sep 2026, NSE daily volume. Days with no trades count as zero.)</p>
+<p>The typical govt bond doesn’t trade at all on 3 days out of 4. Only 24 of the 132 trade more than ₹1L on a typical day. T-bills and state govt bonds are worse. REITs and the big InvITs trade in crores every day.</p>
+<p>The demand is huge for sure. But it sits with banks, insurers and funds trading in crores on RBI’s own platform (NDS-OM). Retail gets whatever is left on the exchange, or the odd lot segment of NDS-OM through RBI Retail Direct (<a href="https://www.rbi.org.in/commonperson/english/scripts/FAQs.aspx?Id=3337" class="external">RBI<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>).</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th></th><th>RBI Retail Direct</th><th>Through your broker</th></tr></thead><tbody><tr><td>Where the bonds sit</td><td>gilt account with RBI</td><td>your demat</td></tr><tr><td>Cost to open</td><td>free</td><td>broker’s charges</td></tr><tr><td>How you sell</td><td>NDS-OM odd lot segment</td><td>exchange, if there’s a buyer</td></tr><tr><td>Can you pledge it for margin</td><td>not from there, move it to your demat first (see Pledging)</td><td>yes</td></tr></tbody></table></div>
+<p>So plan to hold to maturity. If you might need the money back early, a govt bond isn’t the place for it.</p>
+<h3 id="and-they-dont-grow">And they don’t grow<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#and-they-dont-grow" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>It generates income for you but it doesn’t grow your capital. At the end of the tenure you get back exactly what you put in. Inflation takes care of the rest. More on that when we put everything side by side.</p>
+<h2 id="reits-and-invits">REITs and InvITs<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#reits-and-invits" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>The other way to get regular income is REITs (offices, malls) and InvITs (roads, power lines, pipelines). It’s like owning a slice of the building and getting your share of the rent.</p>
+<p>They have to pass at least 90% of their distributable cash to unitholders (<a href="https://nsearchives.nseindia.com/web/sites/default/files/inline-files/SEBI%20Circular_06122023_REITs.PDF" class="external">SEBI circular<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>, <a href="https://www.azbpartners.com/bank/qa-key-requirements-for-a-real-estate-investment-trust-in-india-key-regulatory-requirements/" class="external">summary<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>), and most pay every quarter. And unlike a bond, the units can go up as rents go up.</p>
+<h3 id="where-the-payout-actually-comes-from">Where the payout actually comes from<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#where-the-payout-actually-comes-from" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>Say you buy 1 unit for ₹1,000. The trust doesn’t own the building directly. It owns a company (an SPV) that owns the building, and it funds that company two ways: it owns its shares, and it lends it money.</p>
+<p>The building earns rent. Out of that, the SPV pays the trust:</p>
+<ul>
+<li><strong>interest</strong> on the loan,</li>
+<li>a <strong>dividend</strong> on the shares,</li>
+<li>and some <strong>repayment</strong> of the loan itself.</li>
+</ul>
+<p>The trust passes it on to you. So say your ₹90 for the year came in as:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Bucket</th><th>You get</th><th>What it really is</th></tr></thead><tbody><tr><td>Interest</td><td>₹60</td><td>income</td></tr><tr><td>Dividend</td><td>₹10</td><td>income</td></tr><tr><td>Repayment of debt</td><td>₹20</td><td><strong>your own money coming back</strong></td></tr></tbody></table></div>
+<p>So ₹70 is income and ₹20 is your ₹1,000 shrinking to ₹980. The ₹90 looks like a 9% yield. The income part is 7%.</p>
+<p>Why InvIT units went nowhere while REIT units went up: a toll road is handed back to the govt when the concession ends. Every year there’s less of it left, so a lot of each payout is repayment, and the unit price drifts down to reflect that. An office building stays, and the rent goes up. So less repayment, and the units can grow.</p>
+<p>That’s why InvITs pay a lot more than REITs (roughly 9 to 12% of the price a year vs 5 to 6.5%), and it’s not all income (<a href="https://rupeezy.in/stocks/reits-in-india" class="external">Rupeezy<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>). High yield doesn’t mean it’s all income.</p>
+<p>Also:</p>
+<ul>
+<li>The payout isn’t fixed like a coupon. It moves with occupancy, rents, traffic and tariffs.</li>
+<li>Each bucket is taxed differently. More on tax below.</li>
+</ul>
+<h2 id="swp-the-classic-fire-way">SWP: the classic FIRE way<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#swp-the-classic-fire-way" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Then we have SWP. You put money in a fund that makes Y% a year and withdraw X% a year.</p>
+<p>Roughly: <strong>Y − X − inflation = how fast your money is really growing.</strong></p>
+<p>Say the fund makes 10%, you withdraw 4% and inflation is 6%. That’s about 0. Your money roughly holds its value in today’s rupees and pays you every month. (The chart shows it slowly shrinking: the formula is a shortcut, the chart is the exact math.) Withdraw 6% and it’s −2% a year, and it lasts 25 years.</p>
+<p><img src="./assets/income/swp.png" alt="Withdrawing 3% to 6% a year from an equity fund"/></p>
+<p>What you get in the first year:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>You put in</th><th>3%</th><th>4%</th><th>5%</th><th>6%</th></tr></thead><tbody><tr><td>₹10L</td><td>₹2,500/mo</td><td>₹3,333/mo</td><td>₹4,167/mo</td><td>₹5,000/mo</td></tr><tr><td>₹25L</td><td>₹6,250</td><td>₹8,333</td><td>₹10,417</td><td>₹12,500</td></tr><tr><td>₹50L</td><td>₹12,500</td><td>₹16,667</td><td>₹20,833</td><td>₹25,000</td></tr><tr><td>₹75L</td><td>₹18,750</td><td>₹25,000</td><td>₹31,250</td><td>₹37,500</td></tr><tr><td>₹1 Cr</td><td>₹25,000</td><td>₹33,333</td><td>₹41,667</td><td>₹50,000</td></tr></tbody></table></div>
+<p>And how long it lasts, withdrawal going up with inflation (6%) every year. This one is the same at every size, it only changes with the rates:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Withdraw a year</th><th>8% return</th><th>10% return</th><th>12% return</th></tr></thead><tbody><tr><td>3%</td><td>50+ yrs</td><td>50+ yrs</td><td>50+ yrs</td></tr><tr><td>4%</td><td>33 yrs</td><td>50+ yrs</td><td>50+ yrs</td></tr><tr><td>5%</td><td>24 yrs</td><td>35 yrs</td><td>50+ yrs</td></tr><tr><td>6%</td><td>19 yrs</td><td>25 yrs</td><td>40 yrs</td></tr><tr><td>7%</td><td>16 yrs</td><td>19 yrs</td><td>26 yrs</td></tr></tbody></table></div>
+<p>So if you want the money to last longer you need one of three things: more capital, a higher return, or a lower withdrawal rate. That’s it. There’s no fourth lever.</p>
+<p>Mind you, this assumes the same return every year. Real markets don’t do that. A crash in your first few years of withdrawing hurts a lot more than the same crash 20 years in.</p>
+<h2 id="the-tax-angle">The tax angle<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#the-tax-angle" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>All of these are taxed differently. Before you do any of it at scale, figure out which one actually leaves the most in your hand.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Income</th><th>How it’s taxed (as I understand it, check before acting)</th></tr></thead><tbody><tr><td>Govt bond coupon</td><td>your slab rate</td></tr><tr><td>Corporate bond interest</td><td>your slab rate</td></tr><tr><td>REIT / InvIT interest part</td><td>your slab rate</td></tr><tr><td>REIT / InvIT dividend part</td><td>depends on the tax regime the trust’s SPV chose</td></tr><tr><td>REIT / InvIT repayment of debt</td><td>taxable since Finance Act 2023 (<a href="https://www.business-standard.com/amp/article/current-affairs/government-proposes-tax-relief-for-reits-and-invits-in-finance-bill-2023-123032401316_1.html" class="external">Business Standard<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>), check the current year</td></tr><tr><td>Stock dividends</td><td>your slab rate</td></tr><tr><td>Option selling profit</td><td>business income, slab rate</td></tr><tr><td>SWP from an equity fund</td><td>capital gains on the units sold: 20% within a year, 12.5% after a year above ₹1.25L (<a href="https://cleartax.in/s/ltcg-sale-stocks" class="external">ClearTax<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>)</td></tr></tbody></table></div>
+<p>That last row is why SWP is interesting. Only the gain part of each withdrawal is taxed, not the whole amount.</p>
+<p>Now the part most people get wrong. “Slab rate” doesn’t mean 30%. It depends on your total income for the year. Under the new regime (<a href="https://mobikwik.bankbazaar.com/tax/income-tax-slabs.html" class="external">FY2026-27 slabs<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>):</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Your total income a year</th><th>Tax</th></tr></thead><tbody><tr><td>up to ₹12L</td><td><strong>zero</strong> (the 87A rebate cancels it)</td></tr><tr><td>₹15L</td><td>~₹1.09L (7.3%)</td></tr><tr><td>₹24L</td><td>~₹3.12L (13%)</td></tr><tr><td>₹40L</td><td>~₹8.11L (20%)</td></tr></tbody></table></div>
+<p>So if these payouts are your only income, you pay nothing until they cross ₹12L a year. That’s ₹1.90 Cr in govt bonds, ₹2 Cr in REITs or ₹1.09 Cr in InvITs. Every size in this post stays under it.</p>
+<p>If you already earn over ₹24L a year (salary, trading profit), every rupee on top is taxed at 30% + cess. That case is in the next section.</p>
+<h2 id="side-by-side-by-how-much-you-put-in">Side by side, by how much you put in<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#side-by-side-by-how-much-you-put-in" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Year 1, if this is your only income (so no tax):</p>
+<p><img src="./assets/income/ex_sizes.png" alt="What each choice pays you a month, by how much you put in"/></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>You put in</th><th>Govt bonds</th><th>REITs</th><th>InvITs</th><th>Equity fund, 4% SWP</th><th>Mix 40/20/20/20</th></tr></thead><tbody><tr><td>₹10L</td><td>₹5,250</td><td>₹5,000</td><td>₹9,167</td><td>₹3,333</td><td>₹5,600</td></tr><tr><td>₹25L</td><td>₹13,125</td><td>₹12,500</td><td>₹22,917</td><td>₹8,333</td><td>₹14,000</td></tr><tr><td>₹50L</td><td>₹26,250</td><td>₹25,000</td><td>₹45,833</td><td>₹16,667</td><td>₹28,000</td></tr><tr><td>₹75L</td><td>₹39,375</td><td>₹37,500</td><td>₹68,750</td><td>₹25,000</td><td>₹42,000</td></tr><tr><td>₹1 Cr</td><td>₹52,500</td><td>₹50,000</td><td>₹91,667</td><td>₹33,333</td><td>₹56,000</td></tr></tbody></table></div>
+<p>Yields: govt 6.3%, REITs 6%, InvITs 11% (part is your capital coming back), equity fund 4% withdrawn.</p>
+<p>The mix is just an example of spreading across all four: 40% govt bonds, 20% each in REITs, InvITs and an equity fund SWP. Not a recommendation. Play with your own split in the calculator at the end.</p>
+<p>Already earning ₹30L a year? Everything on top is taxed at 30% + cess:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>You put in</th><th>Govt bonds</th><th>REITs</th><th>InvITs</th><th>Equity fund, 4% SWP</th><th>Mix 40/20/20/20</th></tr></thead><tbody><tr><td>₹10L</td><td>₹3,612</td><td>₹3,440</td><td>₹6,307</td><td>₹3,333</td><td>₹4,061</td></tr><tr><td>₹25L</td><td>₹9,030</td><td>₹8,600</td><td>₹15,767</td><td>₹8,333</td><td>₹10,152</td></tr><tr><td>₹50L</td><td>₹18,060</td><td>₹17,200</td><td>₹31,533</td><td>₹16,667</td><td>₹20,304</td></tr><tr><td>₹75L</td><td>₹27,090</td><td>₹25,800</td><td>₹47,300</td><td>₹25,000</td><td>₹30,456</td></tr><tr><td>₹1 Cr</td><td>₹36,120</td><td>₹34,400</td><td>₹63,067</td><td>₹33,333</td><td>₹40,608</td></tr></tbody></table></div>
+<p>That’s the SWP’s tax edge showing up: it pays the same either way. (REIT/InvIT payouts treated as fully taxable here to stay on the safe side.)</p>
+<p>And 15 years later, what the same payout still buys:</p>
+<p><img src="./assets/income/ex_inflation.png" alt="Same payout, 15 years later: what it still buys"/></p>
+<p>At 6% inflation, a bond coupon buys 42% of what it buys today after 15 years. A payout that grows 3% a year (roughly what REITs did) still buys 65%. An SWP you raise with inflation every year buys 100%, but that comes out of the fund. The mix lands at 53%. Same at every size.</p>
+<h2 id="had-you-done-this-in-dec-2021">Had you done this in Dec 2021<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#had-you-done-this-in-dec-2021" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Those were assumptions. So I ran it on real data: actual payouts from NSE corporate actions and actual exchange prices, Dec 2021 to Sep 2026.</p>
+<p>The setup:</p>
+<ul>
+<li>Govt bonds: a 10-year govt bond bought in Dec 2021, held.</li>
+<li>REITs and InvITs: every one that was listed in Dec 2021, equal amounts in each. No picking.</li>
+<li>Equity fund: a Nifty 50 index fund (ETF), withdrawing 4% a year, raised 6% every year.</li>
+<li>Tax: new regime slabs, as if this was your only income.</li>
+</ul>
+<p><img src="./assets/income/bt_curves.png" alt="₹10L put in Dec 2021, five ways: what it's worth, and what it paid you"/></p>
+<p>Top: what your ₹10L is worth each month, one line per choice. Bottom: what each one paid to your account each year. Worth = what you still hold would sell for. Paid to you = every coupon, distribution or withdrawal that landed in your bank account.</p>
+<p>Your size, Sep 2026, worth + paid to your account = total:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th></th><th>₹10L put in</th><th>₹25L put in</th><th>₹50L put in</th><th>₹75L put in</th><th>₹1 Cr put in</th></tr></thead><tbody><tr><td>All govt bonds</td><td>₹9.9L + ₹3L = <strong>₹13L</strong></td><td>₹24.9L + ₹7.6L = <strong>₹32.5L</strong></td><td>₹49.8L + ₹15.2L = <strong>₹65L</strong></td><td>₹74.6L + ₹22.9L = <strong>₹97.5L</strong></td><td>₹99.5L + ₹30.5L = <strong>₹1.30 Cr</strong></td></tr><tr><td>All REITs</td><td>₹13.1L + ₹3.1L = <strong>₹16.3L</strong></td><td>₹32.9L + ₹7.8L = <strong>₹40.7L</strong></td><td>₹65.7L + ₹15.7L = <strong>₹81.4L</strong></td><td>₹98.6L + ₹23.5L = <strong>₹1.22 Cr</strong></td><td>₹1.31 Cr + ₹31.4L = <strong>₹1.63 Cr</strong></td></tr><tr><td>All InvITs</td><td>₹10.7L + ₹5.4L = <strong>₹16.1L</strong></td><td>₹26.6L + ₹13.5L = <strong>₹40.2L</strong></td><td>₹53.3L + ₹27L = <strong>₹80.3L</strong></td><td>₹79.9L + ₹40.6L = <strong>₹1.20 Cr</strong></td><td>₹1.07 Cr + ₹54.1L = <strong>₹1.61 Cr</strong></td></tr><tr><td>All Nifty 50 fund, 4% SWP</td><td>₹11.8L + ₹2.2L = <strong>₹14L</strong></td><td>₹29.5L + ₹5.4L = <strong>₹34.9L</strong></td><td>₹59L + ₹10.9L = <strong>₹69.8L</strong></td><td>₹88.5L + ₹16.3L = <strong>₹1.05 Cr</strong></td><td>₹1.18 Cr + ₹21.7L = <strong>₹1.40 Cr</strong></td></tr><tr><td>Mix 40/20/20/20</td><td>₹11.1L + ₹3.4L = <strong>₹14.5L</strong></td><td>₹27.7L + ₹8.4L = <strong>₹36.2L</strong></td><td>₹55.5L + ₹16.8L = <strong>₹72.3L</strong></td><td>₹83.2L + ₹25.2L = <strong>₹1.08 Cr</strong></td><td>₹1.11 Cr + ₹33.6L = <strong>₹1.45 Cr</strong></td></tr></tbody></table></div>
+<p>It scales exactly with size: even ₹1 Cr in InvITs paid ~₹11.7L a year, under the ₹12L where tax starts, so nobody here paid tax. A year, all in: govt bonds 5.6%, REITs 10.7%, InvITs 10.4%, Nifty 50 fund with SWP 7.2%, mix 8.0%.</p>
+<p>So, had you done this in Dec 2021:</p>
+<ul>
+<li><strong>All in govt bonds:</strong> the exact same ₹61,000 a year per ₹10L, every year. The money didn’t grow at all. Predictable, but that ₹61,000 already buys about a quarter less than it did.</li>
+<li><strong>All in REITs:</strong> paid about the same as bonds to start, but the payout grew (₹62,920 → ₹70,374 a year per ₹10L by 2025) and the units went up 31%. The best total, and the only income that kept up with inflation.</li>
+<li><strong>All in InvITs:</strong> the biggest payouts by far, ~₹1.15L a year per ₹10L. But the units went nowhere (+6.5% in 5 years), because part of every payout was your own money coming back. Same total as REITs, very different way of getting there.</li>
+<li><strong>All in a Nifty 50 fund with a 4% SWP:</strong> the smallest payout to start (₹40,200 a year per ₹10L), raised every year, and the fund still grew 18% after all the withdrawals.</li>
+<li><strong>The mix:</strong> ~₹70,000 a year per ₹10L (~₹5,800 a month), and the money grew 11%. Got paid and didn’t lose ground.</li>
+</ul>
+<p>The catch: months aren’t equal. Payouts land when they land.</p>
+<p><img src="./assets/income/bt_monthly.png" alt="Every ₹10L split 40/20/20/20 in Dec 2021: what actually landed each month"/></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>You put in</th><th>Average month</th><th>Smallest month</th><th>Biggest month</th><th>Cash buffer to pay yourself the average every month</th></tr></thead><tbody><tr><td>₹10L</td><td>₹5,798</td><td>₹667</td><td>₹20,981</td><td>₹8,842</td></tr><tr><td>₹25L</td><td>₹14,496</td><td>₹1,667</td><td>₹52,452</td><td>₹22,104</td></tr><tr><td>₹50L</td><td>₹28,992</td><td>₹3,333</td><td>₹1.05L</td><td>₹44,208</td></tr><tr><td>₹75L</td><td>₹43,488</td><td>₹5,000</td><td>₹1.57L</td><td>₹66,311</td></tr><tr><td>₹1 Cr</td><td>₹57,984</td><td>₹6,667</td><td>₹2.10L</td><td>₹88,415</td></tr></tbody></table></div>
+<p>So keep about 1.5 months of payouts in cash and pay yourself a fixed amount from it. Then it feels like a salary.</p>
+<p>Mind you:</p>
+<ul>
+<li>This is one 5-year window, and it was a kind one for REITs and Nifty. History, not a promise.</li>
+<li>6 of ~60 payouts were missing from the NSE data, so I filled them with the average of the quarters around them.</li>
+<li>Same split, same rules, no hindsight picking. But still, it’s one run.</li>
+</ul>
+<h2 id="pledging-the-same-money-works-twice">Pledging: the same money works twice<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#pledging-the-same-money-works-twice" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>These can also be pledged for margin, so the same money pays you and backs your trading. Zerodha takes a haircut first: 10% on govt bonds, 9% on REITs and InvITs, 6% on a Nifty ETF (<a href="https://zerodha.com/approved-securities" class="external">Zerodha’s list<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>, Dec 2026).</p>
+<p>The catch is the 50% rule. Your margin has two buckets: cash, and everything else. Overnight, “everything else” can’t be bigger than cash. Govt bonds count as cash. REITs, InvITs and ETFs don’t (<a href="https://www.nseindia.com/static/trade/members-faqs-margin-collection-and-reporting" class="external">NSE<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>).</p>
+<p><img src="./assets/income/pledge.png" alt="Pledge ₹10L: how much you can use intraday vs overnight"/></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Pledge ₹10L of</th><th>Intraday*</th><th>Overnight</th></tr></thead><tbody><tr><td>All govt bonds</td><td>₹9L</td><td>₹9L</td></tr><tr><td>All REITs</td><td>₹9.1L</td><td>₹0</td></tr><tr><td>All InvITs</td><td>₹9.1L</td><td>₹0</td></tr><tr><td>Nifty 50 fund (SWP)</td><td>₹9L</td><td>₹0</td></tr><tr><td>Mix 40/20/20/20</td><td>₹9L</td><td>₹7.2L</td></tr></tbody></table></div>
+<p>(Multiply by your size. Overnight ₹0 = unless the same amount of cash or govt bonds sits next to it.)</p>
+<p>So govt bonds work fully. REITs, InvITs and ETFs on their own only work intraday*. In a mix, the bonds carry an equal amount of the rest. That’s the real reason govt bonds are in the mix, not the yield.</p>
+<p>*Intraday you can use all of it, no interest, but Zerodha charges ₹40 an order instead of ₹20 (<a href="https://tradingqna.com/t/change-in-brokerage-for-intraday-use-of-collateral/192477" class="external">TradingQnA<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>). Overnight, going over the 50% costs interest (<a href="https://zerodha.com/z-connect/business-updates/introducing-instant-pledging" class="external">Zerodha<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>).</p>
+<p>Mind you:</p>
+<ul>
+<li>It only works for futures and option selling. Option buying needs cash.</li>
+<li>Losses are paid in cash, not from the pledge. Keep a cash buffer.</li>
+<li>You can’t sell what’s pledged. For an SWP, keep a year of withdrawals unpledged.</li>
+<li>The bond has to sit in your demat. Buy it through your broker (<a href="https://zerodha.com/z-connect/general/start-investing-in-g-secs" class="external">Zerodha<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>). Moving it from RBI Retail Direct works but means per-bond paperwork, a courier and ₹150 + GST (<a href="https://support.zerodha.com/category/your-zerodha-account/transfer-of-shares-and-conversion-of-shares/transfer-securities/articles/transfer-g-sec-from-rbi-retail-direct-to-zerodha" class="external">Zerodha<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>).</li>
+</ul>
+<h2 id="putting-it-together-what-return-you-need-for-50000-a-month">Putting it together: what return you need for ₹50,000 a month<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#putting-it-together-what-return-you-need-for-50000-a-month" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Say you need ₹50,000 a month. Your income assets pay part of it. Your trading has to make the rest. The question is what return a month that takes.</p>
+<p><strong>If everything sits in income assets and you trade on the pledged margin:</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>You put in</th><th>Mix pays you</th><th>Left for trading</th><th>Margin you trade on</th><th>Return needed a month</th></tr></thead><tbody><tr><td>₹10L</td><td>₹5,600</td><td>₹44,400</td><td>₹7.2L</td><td>6.17%</td></tr><tr><td>₹25L</td><td>₹14,000</td><td>₹36,000</td><td>₹18L</td><td>2.00%</td></tr><tr><td>₹50L</td><td>₹28,000</td><td>₹22,000</td><td>₹36L</td><td>0.61%</td></tr><tr><td>₹75L</td><td>₹42,000</td><td>₹8,000</td><td>₹54L</td><td>0.15%</td></tr><tr><td>₹1 Cr</td><td>₹56,000</td><td>₹0</td><td>₹72L</td><td><strong>0%</strong></td></tr></tbody></table></div>
+<p>(Mix 40/20/20/20, year 1, overnight margin. All in govt bonds needs a bit less, because it gives ₹9L of margin per ₹10L.)</p>
+<p>At ₹10L you’d need 6% a month just to pay the bills. That’s not a plan. At ₹50L it’s about 0.6%. At ₹1 Cr the payouts cover it.</p>
+<p><strong>And if you just kept it all in cash and didn’t pledge?</strong> Same ₹50,000, tax included:</p>
+<p><img src="./assets/income/cash_vs_pledge.png" alt="Return your trading needs for ₹50,000 a month: all cash vs pledged"/></p>
+<p>In rupees, pledged always asks less of your trading: the payouts cover part of it. In %, it depends on size, because pledged trades on a smaller pot. At ₹10L it’s ₹44,400 on ₹7.2L of margin (6.17%) vs ₹50,000 on the full ₹10L (5%). Under ₹25L the payouts are too small to make up for the margin the haircuts and the 50% rule take away. From ₹50L up, pledged wins clearly.</p>
+<p>The other difference doesn’t show up in this table. With all cash, a bad month means no income that month. With income assets, the payouts land anyway. Cash is simpler though: no pledging, no 50% rule, and you can buy options too.</p>
+<p>And all of this is before brokerage, STT, exchange charges and slippage. Those depend on how often you trade, so add them on top.</p>
+<p>So when you design a strategy, start from this number. Not “what can it make”, but “does it clear my break-even every month, after its costs and tax”.</p>
+<h2 id="so-how-much-do-you-need">So how much do you need?<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#so-how-much-do-you-need" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>That’s the whole point of this post. A rough estimate: how much you need in income assets so that the markets pay your bills, and what’s left for your trading to make if you go full time.</p>
+<p><strong>Try it with your own numbers:</strong> <a href="https://obsidianquantsystems.com/tools/income-calculator/" class="external">the income calculator<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>. Put in what you need a month, your capital and your split. It shows what your money pays you, the margin you get by pledging it, and the return your trading needs after tax, pledged vs all cash, at every size. Works on a phone.</p>
+<h2 id="next">Next<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#next" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>How to pick stocks which give dividends, with a screener of every stock’s payout history.</li>
+<li>How to calc your FIRE number: how to calc your FIRE number</li>
+</ul>
+<p>This is how I think about it, with real numbers. Not advice.</p>
+<h2 id="sources">Sources<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#sources" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>RBI, Government Securities FAQ: coupons, T-bills: <a href="https://www.rbi.org.in/commonperson/english/scripts/FAQs.aspx?Id=711" class="external">https://www.rbi.org.in/commonperson/english/scripts/FAQs.aspx?Id=711<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
+<li>RBI, Retail Direct Scheme FAQ: gilt account, NDS-OM odd lot, pledge: <a href="https://www.rbi.org.in/commonperson/english/scripts/FAQs.aspx?Id=3337" class="external">https://www.rbi.org.in/commonperson/english/scripts/FAQs.aspx?Id=3337<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
+<li>Zerodha, buying govt bonds through Coin: <a href="https://zerodha.com/z-connect/general/start-investing-in-g-secs" class="external">https://zerodha.com/z-connect/general/start-investing-in-g-secs<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
+<li>Zerodha, transfer from RBI Retail Direct to Zerodha (read 17 Dec 2026): <a href="https://support.zerodha.com/category/your-zerodha-account/transfer-of-shares-and-conversion-of-shares/transfer-securities/articles/transfer-g-sec-from-rbi-retail-direct-to-zerodha" class="external">https://support.zerodha.com/category/your-zerodha-account/transfer-of-shares-and-conversion-of-shares/transfer-securities/articles/transfer-g-sec-from-rbi-retail-direct-to-zerodha<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
+<li>Zerodha, approved securities for pledging: haircuts, cash vs non-cash collateral, the 50% rule, pledge charges (read 17 Dec 2026): <a href="https://zerodha.com/approved-securities" class="external">https://zerodha.com/approved-securities<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
+<li>Zerodha, introducing instant pledging: interest on non-cash use beyond 50%: <a href="https://zerodha.com/z-connect/business-updates/introducing-instant-pledging" class="external">https://zerodha.com/z-connect/business-updates/introducing-instant-pledging<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
+<li>TradingQnA, ₹40 brokerage for intraday use of collateral from April 2026: <a href="https://tradingqna.com/t/change-in-brokerage-for-intraday-use-of-collateral/192477" class="external">https://tradingqna.com/t/change-in-brokerage-for-intraday-use-of-collateral/192477<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
+<li>NSE, margin collection FAQ: 50% cash rule: <a href="https://www.nseindia.com/static/trade/members-faqs-margin-collection-and-reporting" class="external">https://www.nseindia.com/static/trade/members-faqs-margin-collection-and-reporting<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
+<li>SEBI circular, 6 Dec 2023, REIT distributions: <a href="https://nsearchives.nseindia.com/web/sites/default/files/inline-files/SEBI%20Circular_06122023_REITs.PDF" class="external">https://nsearchives.nseindia.com/web/sites/default/files/inline-files/SEBI%20Circular_06122023_REITs.PDF<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
+<li>AZB &amp; Partners, REIT rules summary: <a href="https://www.azbpartners.com/bank/qa-key-requirements-for-a-real-estate-investment-trust-in-india-key-regulatory-requirements/" class="external">https://www.azbpartners.com/bank/qa-key-requirements-for-a-real-estate-investment-trust-in-india-key-regulatory-requirements/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
+<li>Rupeezy, REIT payouts and the capital-return part: <a href="https://rupeezy.in/stocks/reits-in-india" class="external">https://rupeezy.in/stocks/reits-in-india<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
+<li>Business Standard, Finance Bill 2023 on REIT/InvIT taxation: <a href="https://www.business-standard.com/amp/article/current-affairs/government-proposes-tax-relief-for-reits-and-invits-in-finance-bill-2023-123032401316_1.html" class="external">https://www.business-standard.com/amp/article/current-affairs/government-proposes-tax-relief-for-reits-and-invits-in-finance-bill-2023-123032401316_1.html<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
+<li>ClearTax, capital gains on equity: <a href="https://cleartax.in/s/ltcg-sale-stocks" class="external">https://cleartax.in/s/ltcg-sale-stocks<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
+<li>BankBazaar, new regime tax slabs FY2026-27 and the 87A rebate: <a href="https://mobikwik.bankbazaar.com/tax/income-tax-slabs.html" class="external">https://mobikwik.bankbazaar.com/tax/income-tax-slabs.html<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
+<li>Yields and the Dec 2021 to Sep 2026 run: NSE corporate actions (payouts) and exchange daily closing prices. The data used: REITs: Embassy Office Parks, Mindspace Business Parks, Brookfield India (every REIT listed in Dec 2021). InvITs: IndiGrid, PowerGrid InvIT, IRB InvIT (every publicly traded InvIT listed then). Govt bond: 6.10% GS 2031. Equity fund: a Nifty 50 ETF. Named only so you can check the numbers, not as recommendations.</li>
+<li>My own charts and tables: assets/income/income.py</li>
+</ul></article><hr/><div class="page-footer"></div></div><div class="right sidebar"><div class="graph"><h3>Graph View</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+                s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
+                c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
+                C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
+                c1.106,0.86,2.44,1.436,3.898,1.619v10.16c-2.833,0.478-5,2.942-5,5.91c0,3.309,2.691,6,6,6s6-2.691,6-6c0-2.967-2.167-5.431-5-5.91
+                v-10.16c1.458-0.183,2.792-0.759,3.898-1.619l7.669,7.669C41.215,39.576,41,40.26,41,41c0,2.206,1.794,4,4,4s4-1.794,4-4
+                s-1.794-4-4-4c-0.74,0-1.424,0.215-2.019,0.567l-7.669-7.669C36.366,28.542,37,26.846,37,25s-0.634-3.542-1.688-4.897l9.665-9.665
+                C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
+                S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
+                s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-0" aria-expanded="true"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0"><a href="#how-to-generate-income-from-financial-markets" data-for="how-to-generate-income-from-financial-markets">How to generate income from financial markets</a></li><li class="depth-1"><a href="#why-im-even-looking-at-this" data-for="why-im-even-looking-at-this">Why I’m even looking at this</a></li><li class="depth-1"><a href="#what-each-asset-is-for" data-for="what-each-asset-is-for">What each asset is for</a></li><li class="depth-1"><a href="#where-the-income-can-come-from" data-for="where-the-income-can-come-from">Where the income can come from</a></li><li class="depth-1"><a href="#govt-bonds" data-for="govt-bonds">Govt bonds</a></li><li class="depth-2"><a href="#turning-2-payouts-a-year-into-12" data-for="turning-2-payouts-a-year-into-12">Turning 2 payouts a year into 12</a></li><li class="depth-2"><a href="#the-main-main-main-issue-liquidity" data-for="the-main-main-main-issue-liquidity">The main main main issue: liquidity</a></li><li class="depth-2"><a href="#and-they-dont-grow" data-for="and-they-dont-grow">And they don’t grow</a></li><li class="depth-1"><a href="#reits-and-invits" data-for="reits-and-invits">REITs and InvITs</a></li><li class="depth-2"><a href="#where-the-payout-actually-comes-from" data-for="where-the-payout-actually-comes-from">Where the payout actually comes from</a></li><li class="depth-1"><a href="#swp-the-classic-fire-way" data-for="swp-the-classic-fire-way">SWP: the classic FIRE way</a></li><li class="depth-1"><a href="#the-tax-angle" data-for="the-tax-angle">The tax angle</a></li><li class="depth-1"><a href="#side-by-side-by-how-much-you-put-in" data-for="side-by-side-by-how-much-you-put-in">Side by side, by how much you put in</a></li><li class="depth-1"><a href="#had-you-done-this-in-dec-2021" data-for="had-you-done-this-in-dec-2021">Had you done this in Dec 2021</a></li><li class="depth-1"><a href="#pledging-the-same-money-works-twice" data-for="pledging-the-same-money-works-twice">Pledging: the same money works twice</a></li><li class="depth-1"><a href="#putting-it-together-what-return-you-need-for-50000-a-month" data-for="putting-it-together-what-return-you-need-for-50000-a-month">Putting it together: what return you need for ₹50,000 a month</a></li><li class="depth-1"><a href="#so-how-much-do-you-need" data-for="so-how-much-do-you-need">So how much do you need?</a></li><li class="depth-1"><a href="#next" data-for="next">Next</a></li><li class="depth-1"><a href="#sources" data-for="sources">Sources</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="https://obsidianquantsystems.com/">Home</a></li><li><a href="https://obsidianquantsystems.com/tools/">Calculators</a></li></ul></footer></div></div></body><script type="application/javascript" data-persist="true">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module" data-persist="true">function E(a,e){if(!a)return;function t(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function n(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}a?.addEventListener("click",t),window.addCleanup(()=>a?.removeEventListener("click",t)),document.addEventListener("keydown",n),window.addCleanup(()=>document.removeEventListener("keydown",n))}function f(a){for(;a.firstChild;)a.removeChild(a.firstChild)}var m=class{constructor(e,t){this.container=e;this.content=t;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),t=this.onMouseMove.bind(this),n=this.onMouseUp.bind(this),o=this.onTouchStart.bind(this),r=this.onTouchMove.bind(this),i=this.onTouchEnd.bind(this),s=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",t),document.addEventListener("mouseup",n),this.container.addEventListener("touchstart",o,{passive:!1}),document.addEventListener("touchmove",r,{passive:!1}),document.addEventListener("touchend",i),window.addEventListener("resize",s),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",t),()=>document.removeEventListener("mouseup",n),()=>this.container.removeEventListener("touchstart",o),()=>document.removeEventListener("touchmove",r),()=>document.removeEventListener("touchend",i),()=>window.removeEventListener("resize",s))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let t=this.createButton("+",()=>this.zoom(.1)),n=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(n),e.appendChild(o),e.appendChild(t),this.container.appendChild(e)}createButton(e,t){let n=document.createElement("button");return n.textContent=e,n.className="mermaid-control-button",n.addEventListener("click",t),window.addCleanup(()=>n.removeEventListener("click",t)),n}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}onTouchStart(e){if(e.touches.length!==1)return;this.isDragging=!0;let t=e.touches[0];this.startPan={x:t.clientX-this.currentPan.x,y:t.clientY-this.currentPan.y}}onTouchMove(e){if(!this.isDragging||e.touches.length!==1)return;e.preventDefault();let t=e.touches[0];this.currentPan={x:t.clientX-this.startPan.x,y:t.clientY-this.startPan.y},this.updateTransform()}onTouchEnd(){this.isDragging=!1}zoom(e){let t=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),n=this.content.getBoundingClientRect(),o=n.width/2,r=n.height/2,i=t-this.scale;this.currentPan.x-=o*i,this.currentPan.y-=r*i,this.scale=t,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){let t=this.content.querySelector("svg").getBoundingClientRect(),n=t.width/this.scale,o=t.height/this.scale;this.scale=1,this.currentPan={x:(this.container.clientWidth-n)/2,y:(this.container.clientHeight-o)/2},this.updateTransform()}},T=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],y;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;y||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let t=y.default,n=new WeakMap;for(let r of e)n.set(r,r.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let c=n.get(s);c&&(s.innerHTML=c)}let r=T.reduce((s,c)=>(s[c]=window.getComputedStyle(document.documentElement).getPropertyValue(c),s),{}),i=document.documentElement.getAttribute("saved-theme")==="dark";t.initialize({startOnLoad:!1,securityLevel:"loose",theme:i?"dark":"base",themeVariables:{fontFamily:r["--codeFont"],primaryColor:r["--light"],primaryTextColor:r["--darkgray"],primaryBorderColor:r["--tertiary"],lineColor:r["--darkgray"],secondaryColor:r["--secondary"],tertiaryColor:r["--tertiary"],clusterBkg:r["--light"],edgeLabelBackground:r["--highlight"]}}),await t.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let r=0;r<e.length;r++){let v=function(){let g=l.querySelector("#mermaid-space"),h=l.querySelector(".mermaid-content");if(!h)return;f(h);let w=i.querySelector("svg").cloneNode(!0);h.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new m(g,h)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},i=e[r],s=i.parentElement,c=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(c),L=c.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),E(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript" data-persist="true"></script><script src="./postscript.js" type="module" data-persist="true"></script></html>
