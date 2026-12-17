@@ -1,0 +1,16 @@
+# ObsidianQuant Systems
+
+> Quant research and trading tools for Indian markets (NSE, F&O, MCX), plus free calculators and articles on generating income from markets.
+
+## Tools
+
+- [Tools index](https://obsidianquantsystems.com/tools/): all free calculators, no sign-up, run in the browser.
+- [Income calculator](https://obsidianquantsystems.com/tools/income-calculator/): how much capital it takes to make a monthly income from the markets. Inputs: income needed a month, capital in income assets (presets ₹10L, ₹25L, ₹50L, ₹75L, ₹1 Cr), separate trading capital in cash, split across govt bonds, REITs, InvITs and an equity fund SWP, pledge on/off, yields, haircuts, other income. Outputs: payouts a month after Indian new-regime slab tax, the gap left for trading, margin from pledging (overnight under the 50% cash rule, and intraday), and the break-even monthly return on that margin after tax (before trading costs) at every size, and the same if it were all cash with no pledge. Accepts URL parameters exp, size, tc, split (e.g. 40-20-20-20), pl.
+
+## Articles
+
+- Coming soon at https://obsidianquantsystems.com/blog/
+
+## About
+
+- [Home](https://obsidianquantsystems.com/): what ObsidianQuant Systems builds.

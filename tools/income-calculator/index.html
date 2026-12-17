@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Income calculator: how much capital to make your monthly income from the markets</title>
+<meta name="description" content="Free calculator for India. Put in the income you need a month and your capital, split it across govt bonds, REITs, InvITs and an equity fund SWP. See what it pays after slab tax, the margin you get by pledging it, and the break-even return your trading needs after tax.">
+<link rel="canonical" href="https://obsidianquantsystems.com/tools/income-calculator/">
+<meta property="og:title" content="How much do I need to make ₹50,000 a month from the markets?">
+<meta property="og:description" content="Capital and split in. Payouts after tax, pledged margin, and the break-even return your trading needs after tax out.">
+<meta property="og:url" content="https://obsidianquantsystems.com/tools/income-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ObsidianQuant Systems">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Income calculator","url":"https://obsidianquantsystems.com/tools/income-calculator/","applicationCategory":"FinanceApplication","operatingSystem":"Any","description":"Monthly income from a split across govt bonds, REITs, InvITs and an equity fund SWP after Indian new-regime slab tax, the margin from pledging them under the 50% cash rule, and the break-even monthly trading return after tax.","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"publisher":{"@type":"Organization","name":"ObsidianQuant Systems","url":"https://obsidianquantsystems.com/"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1217);--ink:light-dark(#10131a,#e8eaee);--mute:light-dark(#5b6070,#9aa0ae);--rule:light-dark(#e3e5ea,#262b35);--red:light-dark(#c1121f,#ff5a63);--blue:light-dark(#0b4f8a,#6fb3f2);--field:light-dark(#f5f6f8,#171b22);
+--c-govt:light-dark(#257de0,#4b9bf0);--c-reit:light-dark(#00a383,#2fcfab);--c-invit:light-dark(#d98f00,#f2b233);--c-swp:light-dark(#d9608f,#f08db3);--c-trade:light-dark(#6a4ce2,#9a85f2);--c-tax:light-dark(#8a8f9c,#7d8494)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Literata,Georgia,serif;overflow-x:clip}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(5vw,16px);padding-right:max(5vw,16px);max-width:1240px;margin:0 auto}
+h1{font-weight:600;font-size:clamp(30px,5vw,46px);line-height:1.05;margin:0 0 6px}
+h2{font-weight:600;font-size:clamp(20px,2.6vw,24px);margin:40px 0 4px;padding-top:16px;border-top:2px solid var(--ink)}
+h2 small{display:block;font-size:15px;font-weight:400;color:var(--mute);margin-top:4px}
+.sub{color:var(--mute);margin:0 0 18px;max-width:64ch}
+.sizes{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.sizes button{font:inherit;font-size:15px;padding:8px 14px;min-height:44px;border-radius:999px;border:1px solid var(--rule);background:var(--field);color:var(--ink);cursor:pointer}
+.sizes button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start;margin-top:14px}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}}
+form{display:grid;gap:16px}
+fieldset{border:0;padding:0;margin:0;display:grid;gap:12px}
+legend{font-weight:600;font-size:15px;padding:0;margin-bottom:6px}
+label,.lab{display:grid;gap:4px;font-size:14px;color:var(--mute)}
+.row{display:flex;align-items:center;gap:10px}
+input[type=number]{font:inherit;font-size:17px;color:var(--ink);background:var(--field);border:1px solid var(--rule);border-radius:8px;padding:10px 12px;width:100%;min-height:44px}
+input[type=range]{width:100%;min-height:28px}
+input:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.unit{color:var(--mute);font-size:14px;white-space:nowrap}
+.sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:baseline}
+label.w{grid-template-columns:1fr auto;align-items:center}
+label.w input{grid-column:1/-1}
+label.w output{color:var(--ink);font-variant-numeric:tabular-nums}
+.presets{display:flex;flex-wrap:wrap;gap:6px}
+.presets button{font:inherit;font-size:13px;padding:6px 10px;min-height:36px;border-radius:8px;border:1px solid var(--rule);background:transparent;color:var(--ink);cursor:pointer}
+details{border-top:1px solid var(--rule);padding-top:10px}
+summary{cursor:pointer;color:var(--mute);font-size:14px}
+.inner{display:grid;gap:12px;margin-top:10px}
+.verdict{font-size:clamp(22px,3.4vw,32px);line-height:1.2;margin:0 0 14px;font-weight:600}
+.verdict b{color:var(--blue);font-weight:600}
+.verdict.bad b{color:var(--red)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px 24px;margin:0 0 18px;border-top:2px solid var(--ink);padding-top:12px}
+.figs div{display:grid}
+.figs span{font-size:13px;color:var(--mute)}
+.figs strong{font-size:24px;font-weight:600;font-variant-numeric:tabular-nums}
+.figs small{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+svg{width:100%;display:block;overflow:visible}
+svg text{font:13px Literata,Georgia,serif;fill:var(--ink)}
+svg text.m{fill:var(--mute)}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--mute);margin:6px 0}
+.note{font-size:13px;color:var(--mute);max-width:72ch}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;font-variant-numeric:tabular-nums;width:100%;margin-top:10px}
+th,td{padding:6px 10px;text-align:right;border-bottom:1px solid var(--rule);font-size:15px;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--mute);font-weight:400;font-size:13px;white-space:normal}
+tr.you td{font-weight:600}
+.check{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--ink)}
+.check input{width:20px;height:20px}
+#tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:6px 8px;border-radius:6px;opacity:0;transition:opacity .1s;white-space:nowrap;z-index:9}
+a{color:var(--blue)}
+</style>
+</head>
+<body>
+<div class="band">
+  <h1>How much do you need to make your income from the markets?</h1>
+  <p class="sub">Put in what you need a month and what you have. Your money sits in income assets that pay you, and you pledge them for margin. Whatever the payouts don't cover, your trading has to make, after tax. That's your break-even, before trading costs.</p>
+
+  <div class="grid">
+    <form onsubmit="return false">
+      <fieldset>
+        <legend>1. What you need</legend>
+        <label>Income you need a month
+          <div class="row"><input id="exp" type="number" inputmode="decimal" min="0" step="1000" value="50000"><span class="unit">₹ / month</span></div>
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>2. What you have</legend>
+        <div class="sizes" id="sizes" role="group" aria-label="Capital">
+          <button type="button" data-l="10">₹10L</button><button type="button" data-l="25">₹25L</button><button type="button" data-l="50">₹50L</button><button type="button" data-l="75">₹75L</button><button type="button" data-l="100">₹1 Cr</button>
+        </div>
+        <label>Capital in income assets
+          <div class="row"><input id="size" type="number" inputmode="decimal" min="0" step="1" value="50"><span class="unit">₹ lakh</span></div>
+        </label>
+        <label>Separate trading capital in cash (optional)
+          <div class="row"><input id="tc" type="number" inputmode="decimal" min="0" step="1" value="0"><span class="unit">₹ lakh</span></div>
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>3. How you split it</legend>
+        <div class="presets" aria-label="Presets">
+          <button type="button" data-p="100,0,0,0">All govt bonds</button><button type="button" data-p="0,100,0,0">All REITs</button><button type="button" data-p="0,0,100,0">All InvITs</button><button type="button" data-p="0,0,0,100">All SWP</button><button type="button" data-p="40,20,20,20">Mix 40/20/20/20</button>
+        </div>
+        <label class="w"><span><i class="sw" style="background:var(--c-govt)"></i>Govt bonds</span><output id="w0v"></output><input id="w0" type="range" min="0" max="100" step="5" value="40"></label>
+        <label class="w"><span><i class="sw" style="background:var(--c-reit)"></i>REITs</span><output id="w1v"></output><input id="w1" type="range" min="0" max="100" step="5" value="20"></label>
+        <label class="w"><span><i class="sw" style="background:var(--c-invit)"></i>InvITs</span><output id="w2v"></output><input id="w2" type="range" min="0" max="100" step="5" value="20"></label>
+        <label class="w"><span><i class="sw" style="background:var(--c-swp)"></i>Equity fund, SWP</span><output id="w3v"></output><input id="w3" type="range" min="0" max="100" step="5" value="20"></label>
+        <p class="note" id="wsum" style="margin:0"></p>
+      </fieldset>
+
+      <fieldset>
+        <legend>4. Trading</legend>
+        <label class="check"><input id="pl" type="checkbox" checked> Pledge the income assets for margin</label>
+      </fieldset>
+
+      <details>
+        <summary>Yields, haircuts, other income</summary>
+        <div class="inner">
+          <label>Govt bond yield <div class="row"><input id="y0" type="number" step="0.1" value="6.3"><span class="unit">% a year</span></div></label>
+          <label>REIT yield <div class="row"><input id="y1" type="number" step="0.1" value="6"><span class="unit">% a year</span></div></label>
+          <label>InvIT yield <div class="row"><input id="y2" type="number" step="0.1" value="11"><span class="unit">% a year</span></div></label>
+          <label>SWP withdrawal <div class="row"><input id="y3" type="number" step="0.5" value="4"><span class="unit">% a year</span></div></label>
+          <label>Haircut: govt bonds (count as cash) <div class="row"><input id="h0" type="number" step="0.5" value="10"><span class="unit">%</span></div></label>
+          <label>Haircut: REITs <div class="row"><input id="h1" type="number" step="0.5" value="9"><span class="unit">%</span></div></label>
+          <label>Haircut: InvITs <div class="row"><input id="h2" type="number" step="0.5" value="9"><span class="unit">%</span></div></label>
+          <label>Haircut: equity fund / ETF <div class="row"><input id="h3" type="number" step="0.5" value="6"><span class="unit">%</span></div></label>
+          <label>Other taxable income a year (salary etc.) <div class="row"><input id="other" type="number" inputmode="decimal" min="0" step="1" value="0"><span class="unit">₹ lakh</span></div></label>
+          <p class="note" style="margin:0">Yields: roughly what the exchange showed in Sep 2026. Haircuts: Zerodha's approved list, Dec 2026. Tax: new regime slabs with the 87A rebate.</p>
+        </div>
+      </details>
+    </form>
+
+    <div>
+      <p id="verdict" class="verdict"></p>
+      <div class="figs">
+        <div><span>Your money pays you a month</span><strong id="f1"></strong><small id="f1s"></small></div>
+        <div><span>Left for trading, in hand</span><strong id="f2"></strong></div>
+        <div><span>Margin you trade on, overnight</span><strong id="f3"></strong><small id="f3s"></small></div>
+        <div><span>Break-even return a month</span><strong id="f4"></strong><small id="f4s"></small></div>
+      </div>
+
+      <p class="note" id="cmp" style="margin:-6px 0 16px;font-size:15px"></p>
+      <div class="lab">Where your monthly income comes from, and what your trading has to make for it</div>
+      <svg id="bars" role="img" aria-label="Monthly income split and what trading must make"></svg>
+      <div class="legend" id="leg"></div>
+
+      <h2>At every size<small>Same split. Your row in bold.</small></h2>
+      <div class="scroll"><table id="t"></table></div>
+
+      <p class="note">Year 1. Overnight margin: govt bonds (and your cash) count as cash, everything else can only match them (the 50% rule). Intraday* you can use all of it with no interest, but Zerodha charges ₹40 an order instead of ₹20. Pledged margin works only for futures and option selling, and losses are paid from cash. The SWP slice keeps a year of withdrawals unpledged so you can sell them. Trading profit is taxed at your slab on top of the payouts and other income. Brokerage, STT, exchange charges and slippage depend on how often you trade, so add them on top.</p>
+    </div>
+  </div>
+
+  <p class="note" style="margin-top:36px"><a href="/tools/">More calculators</a> · Not advice. An illustration of your own inputs, not a forecast. Real yields, payouts, haircuts and prices move.</p>
+</div>
+<div id="tip" role="status"></div>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const L=x=>x>=1e7?'₹'+(x/1e7).toFixed(2).replace(/\.00$/,'')+' Cr':'₹'+(x/1e5).toFixed(1).replace(/\.0$/,'')+'L';
+const R=x=>Math.abs(x)>=1e5?L(x):'₹'+Math.round(x).toLocaleString('en-IN');
+const P=x=>(x*100).toFixed(2)+'%';
+const NAMES=['Govt bonds','REITs','InvITs','Equity fund, SWP'],COL=['--c-govt','--c-reit','--c-invit','--c-swp'];
+const SLABS=[[4e5,0],[8e5,.05],[12e5,.10],[16e5,.15],[20e5,.20],[24e5,.25],[Infinity,.30]];
+function tax(inc){let o=0,lo=0;for(const[hi,r]of SLABS){if(inc>lo)o+=(Math.min(inc,hi)-lo)*r;lo=hi}return inc<=12e5?0:Math.min(o,inc-12e5)*1.04}
+const extraTax=(x,base)=>tax(x+base)-tax(base);
+const num=id=>{const v=parseFloat($(id).value);return isFinite(v)?v:0};
+
+function inputs(){
+  const w=[0,1,2,3].map(i=>num('w'+i)),tot=w.reduce((a,b)=>a+b,0)||1;
+  return{exp:num('exp'),size:num('size')*1e5,tc:num('tc')*1e5,w:w.map(x=>x/tot),wraw:w,tot,pl:$('pl').checked,
+    y:[0,1,2,3].map(i=>num('y'+i)/100),hc:[0,1,2,3].map(i=>num('h'+i)/100),other:num('other')*1e5};
+}
+// one size, the whole chain
+function solve(s,size){
+  const a=s.w.map(w=>size*w),parts=a.map((x,i)=>x*s.y[i]);
+  const taxable=parts[0]+parts[1]+parts[2],swp=parts[3];
+  const assetTax=extraTax(taxable,s.other),pays=(taxable+swp-assetTax)/12;
+  const cash=(s.pl?a[0]*(1-s.hc[0]):0)+s.tc;
+  const rest=s.pl?[1,2,3].reduce((t,i)=>t+a[i]*(1-s.hc[i])*(i===3?1-s.y[3]:1),0):0;
+  const night=cash+Math.min(rest,cash),day=cash+rest;
+  const gap=Math.max(s.exp-pays,0),base=s.other+taxable;
+  // net in hand = trading profit - slab tax on it
+  let lo=0,hi=1e10;for(let k=0;k<80;k++){const m=(lo+hi)/2;(m-extraTax(m,base)<gap*12?lo=m:hi=m)}
+  const profit=gap>0?hi:0,tradeTax=profit-gap*12,gross=profit;
+  return{pays,gap,night,day,tradeTax:tradeTax/12,gross:gross/12,need:night?gross/12/night:Infinity};
+}
+
+// same money, all as trading cash: no payouts, trading pays everything
+function cashBE(s,size){const c=size+s.tc;if(!c||s.exp<=0)return 0;
+  let lo=0,hi=1e10;for(let k=0;k<80;k++){const m=(lo+hi)/2;(m-extraTax(m,s.other)<s.exp*12?lo=m:hi=m)}
+  return hi/12/c}
+const tip=$('tip');
+function hover(svg){svg.onmousemove=e=>{const t=e.target.closest('[data-t]');if(!t){tip.style.opacity=0;return}tip.textContent=t.dataset.t;tip.style.opacity=1;tip.style.left=Math.min(e.clientX+12,innerWidth-tip.offsetWidth-8)+'px';tip.style.top=(e.clientY-34)+'px'};svg.onmouseleave=()=>tip.style.opacity=0}
+hover($('bars'));
+
+function drawBars(r,exp){
+  const svg=$('bars'),H=176,W=svg.clientWidth||600;svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.style.height=H+'px';
+  const x0=0,w=W-8,max=Math.max(exp,r.pays+r.gross,1),sc=v=>v/max*w;
+  const rows=[
+    {n:'Your income',y:22,segs:[['--c-govt',Math.min(r.pays,exp),'Paid by your income assets'],['--c-trade',r.gap,'From trading, in hand']]},
+    {n:'Your trading must make',y:106,segs:[['--c-trade',r.gap,'In hand'],['--c-tax',r.tradeTax,'Tax on it']]}];
+  let g='';
+  for(const row of rows){g+=`<text x="0" y="${row.y-6}">${row.n}</text>`;let x=x0,tot=0;
+    for(const[c,v,n]of row.segs){if(v<=0)continue;const ww=Math.max(sc(v)-2,1);g+=`<rect x="${x}" y="${row.y}" width="${ww}" height="30" rx="3" fill="var(${c})" data-t="${n}: ${R(v)} a month"/>`;x+=sc(v);tot+=v}
+    g+=`<text class="m" x="${W-4}" y="${row.y-6}" text-anchor="end">${R(tot)} a month</text>`}
+  svg.innerHTML=g;
+  $('leg').innerHTML=[['--c-govt','Paid by your income assets'],['--c-trade','From trading, in hand'],['--c-tax','Tax on trading profit']].map(([c,n])=>`<span><i class="sw" style="background:var(${c})"></i>${n}</span>`).join('');
+}
+
+function draw(){
+  const s=inputs();
+  [0,1,2,3].forEach(i=>$('w'+i+'v').textContent=Math.round(s.w[i]*100)+'%  ·  '+L(s.size*s.w[i]));
+  $('wsum').textContent=s.tot===100?'':`Sliders add up to ${s.tot}%, so they're scaled to 100%.`;
+  document.querySelectorAll('#sizes button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.l===num('size')));
+  const r=solve(s,s.size),v=$('verdict');
+  $('f1').textContent=R(r.pays);$('f1s').textContent=s.size?`${P(r.pays*12/s.size)} a year on your capital`:'';
+  $('f2').textContent=R(r.gap);
+  $('f3').textContent=L(r.night);$('f3s').textContent=r.day-r.night>1?`${L(r.day)} intraday*`:(s.pl?'':'not pledged');
+  if(r.gap<=0){v.className='verdict';v.innerHTML=`Your money pays the full ${R(s.exp)}. Your trading has to make <b>nothing</b>.`;
+    $('f4').textContent='0%';$('f4s').textContent='';}
+  else if(!r.night){v.className='verdict bad';v.innerHTML=`${R(r.gap)} a month is left, and there's <b>no margin to trade it on</b>. Pledge, add govt bonds or add cash.`;
+    $('f4').textContent='–';$('f4s').textContent='';}
+  else{v.className='verdict'+(r.need>0.03?' bad':'');
+    v.innerHTML=`Your trading needs <b>${P(r.need)} a month</b> on ${L(r.night)} just to break even.`;
+    $('f4').textContent=P(r.need);$('f4s').textContent=`${R(r.gross)}: ${R(r.gap)} + ${R(r.tradeTax)} tax`;}
+  $('cmp').innerHTML=`All of it as cash instead, no income assets, no pledge: <b>${P(cashBE(s,s.size))}</b> a month on ${L(s.size+s.tc)}.`;
+  drawBars(r,s.exp);
+  const sizes=[10e5,25e5,50e5,75e5,1e7];if(!sizes.includes(s.size)&&s.size>0){sizes.push(s.size);sizes.sort((a,b)=>a-b)}
+  $('t').innerHTML='<thead><tr><th>Capital</th><th>Pays you a month</th><th>Left for trading</th><th>Margin, overnight</th><th>Trading must make (incl. tax)</th><th>Break-even a month</th><th>All cash instead, no pledge</th></tr></thead><tbody>'+
+    sizes.map(z=>{const q=solve(s,z);return `<tr${z===s.size?' class="you"':''}><td>${L(z)}</td><td>${R(q.pays)}</td><td>${R(q.gap)}</td><td>${L(q.night)}</td><td>${R(q.gross)}</td><td>${q.gap<=0?'0%':q.night?P(q.need):'–'}</td><td>${P(cashBE(s,z))}</td></tr>`}).join('')+'</tbody>';
+  const qs=new URLSearchParams({exp:s.exp,size:num('size'),tc:num('tc'),split:s.wraw.join('-'),pl:s.pl?1:0});
+  history.replaceState(null,'','?'+qs);
+}
+
+const qs=new URLSearchParams(location.search);
+for(const k of['exp','size','tc'])if(qs.get(k))$(k).value=qs.get(k);
+if(qs.get('split'))qs.get('split').split('-').forEach((v,i)=>{if($('w'+i))$('w'+i).value=v});
+if(qs.get('pl')==='0')$('pl').checked=false;
+document.querySelectorAll('#sizes button').forEach(b=>b.onclick=()=>{$('size').value=b.dataset.l;draw()});
+document.querySelectorAll('.presets button').forEach(b=>b.onclick=()=>{b.dataset.p.split(',').forEach((v,i)=>$('w'+i).value=v);draw()});
+document.addEventListener('input',draw);
+let lastW=innerWidth;addEventListener('resize',()=>{if(innerWidth!==lastW){lastW=innerWidth;draw()}});
+draw();
+}
+</script>
+</body>
+</html>

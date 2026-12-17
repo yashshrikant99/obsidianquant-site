@@ -1,0 +1,6 @@
+# Open to search engines and AI agents.
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+User-agent: *
+Allow: /
+
+Sitemap: https://obsidianquantsystems.com/sitemap.xml
